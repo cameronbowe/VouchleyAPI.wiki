@@ -15,12 +15,12 @@ This uses an external API, therefore you should handle any necessary logic aroun
 Method One _(Using the main utility class)_
 
 ```java
-final VouchleyUser user = VouchleyAPI.getUserById(uuid); //Get the user by their id.
+final VouchleyUser user = VouchleyAPI.getUserById(uuid)
 ```
 
 Method Two _(Using the user class directly)_
 ```java
-final VouchleyUser user = VouchleyUser.getById(uuid); //Get the user by their id.
+final VouchleyUser user = VouchleyUser.getById(uuid);
 ```
 
 </details>
@@ -38,12 +38,12 @@ This uses an external API, therefore you should handle any necessary logic aroun
 Method One _(Using the main utility class)_
 
 ```java
-final VouchleyUser user = VouchleyAPI.getUserByUsername(string); //Get the user by their username.
+final VouchleyUser user = VouchleyAPI.getUserByUsername(string);
 ```
 
 Method Two _(Using the user class directly)_
 ```java
-final VouchleyUser user = VouchleyUser.getByUsername(string); //Get the user by their username.
+final VouchleyUser user = VouchleyUser.getByUsername(string);
 ```
 
 </details>
@@ -86,12 +86,12 @@ This uses an external API, therefore you should handle any necessary logic aroun
 Method One _(Using the main utility class)_
 
 ```java
-final VouchleyUserReview review = VouchleyAPI.getUserReviewByID(uuid); //Get the user review by its id.
+final VouchleyUserReview review = VouchleyAPI.getUserReviewByID(uuid);
 ```
 
 Method Two _(Using the user class directly)_
 ```java
-final VouchleyUserReview review = VouchleyUserReview.getById(uuid); //Get the user review by its id.
+final VouchleyUserReview review = VouchleyUserReview.getById(uuid);
 ```
 
 </details>
