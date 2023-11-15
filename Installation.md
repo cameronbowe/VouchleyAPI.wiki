@@ -50,13 +50,11 @@ implementation("com.github.cameronbowe", "VouchleyAPI", "version")
 Add the following line to your repositories.
 
 ```xml
-<repositories>
-    <repository>
-        <id>central</id>
-        <url>https://repo1.maven.org/maven2</url>
-        <name>Maven Central Repository</name>
-    </repository>
-</repositories>
+<repository>
+    <id>central</id>
+    <url>https://repo1.maven.org/maven2</url>
+    <name>Maven Central Repository</name>
+</repository>
 ```
 
 Add the following line to your dependencies.
