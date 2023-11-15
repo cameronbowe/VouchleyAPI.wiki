@@ -13,7 +13,7 @@ maven { url 'https://jitpack.io' }
 
 Add the following line to your dependencies.
 
-Replace **version** with your desired version in [releases](Woo).
+Replace **version** with your desired version in [releases](https://github.com/cameronbowe/VouchleyAPI/releases).
 
 ```gradle
 implementation 'com.github.cameronbowe:VouchleyAPI:version'
@@ -33,7 +33,7 @@ maven("https://jitpack.io")
 
 Add the following line to your dependencies.
 
-Replace **version** with your desired version in [releases](Woo).
+Replace **version** with your desired version in [releases](https://github.com/cameronbowe/VouchleyAPI/releases).
 
 ```gradle.kts
 implementation("com.github.cameronbowe", "VouchleyAPI", "version")
@@ -58,7 +58,7 @@ Add the following line to your repositories.
 
 Add the following line to your dependencies.
 
-Replace **version** with your desired version in [releases](Woo).
+Replace **version** with your desired version in [releases](https://github.com/cameronbowe/VouchleyAPI/releases).
 
 ```xml
 <dependency>
