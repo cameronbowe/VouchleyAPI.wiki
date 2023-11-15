@@ -8,7 +8,7 @@ Let's use Vouchley's API within your project.
 <br>
 You can retrieve a user by their ID by using the following code.
 
-If this method fails, it will throw a Vouchley Exception.
+If this method fails, it will throw a `VouchleyException`to let you know.
 
 This uses an external API, therefore you should handle any necessary logic around this code to make this thread-safe.
 
@@ -31,7 +31,7 @@ final VouchleyUser user = VouchleyUser.getById(uuid);
 <br>
 You can retrieve a user by their ID using the following code.
 
-If this method fails, it will throw a Vouchley Exception.
+If this method fails, it will throw a `VouchleyException` to let you know.
 
 This uses an external API, therefore you should handle any necessary logic around this code to make this thread-safe.
 
@@ -79,7 +79,7 @@ final List<Integer> donatorBadges = user.getDonatorBadges(); //Allows you to ret
 <br>
 You can retrieve a user's review via its ID by using the following code.
 
-If this method fails, it will throw a Vouchley Exception.
+If this method fails, it will throw a Vouchley Exception to let you know.
 
 This uses an external API, therefore you should handle any necessary logic around this code to make this thread-safe.
 
