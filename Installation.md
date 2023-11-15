@@ -1,4 +1,4 @@
-# VouchleyAPI
+# Installation
 Let's get Vouchley's API installed within your project.
 
 <details>
