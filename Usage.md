@@ -118,3 +118,9 @@ final String platform = review.getPlatform(); //Allows you to retrieve the revie
 ```
 
 </details>
+
+## Exceptions
+
+If any error is encountered, the `VouchleyException.class` is utilized and will be thrown.
+
+There's nothing particularly special about the exception, it just serves as an effective way to distinguish our exceptions.
