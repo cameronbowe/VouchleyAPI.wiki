@@ -1,6 +1,8 @@
 # Installation
 Let's get Vouchley's API installed within your project.
 
+**PLEASE WAIT UNTIL THIS IS UPLOADED TO THE MAVEN CENTRAL TO IMPLEMENT INTO YOUR PROJECTS, A TICKET IS CURRENTLY OPEN AND IT WILL BE ADDED SOON!**
+
 <details>
 <summary>Gradle (Groovy)</summary>
 
@@ -8,7 +10,7 @@ Let's get Vouchley's API installed within your project.
 Add the following line to your repositories.
 
 ```gradle
-maven { url 'https://jitpack.io' }
+mavenCentral()
 ```
 
 Add the following line to your dependencies.
@@ -28,7 +30,7 @@ implementation 'com.github.cameronbowe:VouchleyAPI:version'
 Add the following line to your repositories.
 
 ```gradle.kts
-maven("https://jitpack.io")
+mavenCentral()
 ```
 
 Add the following line to your dependencies.
@@ -50,8 +52,9 @@ Add the following line to your repositories.
 ```xml
 <repositories>
     <repository>
-        <id>jitpack.io</id>
-        <url>https://jitpack.io</url>
+        <id>central</id>
+        <url>https://repo1.maven.org/maven2</url>
+        <name>Maven Central Repository</name>
     </repository>
 </repositories>
 ```
