@@ -2,7 +2,7 @@
 A utility to access Vouchley's API with ease. 
 
 ## Requirements
-Java 8
+Java 8+
 
 ## Installation
 You're stuck on how to integrate API into your project? Check out the [Installation](https://github.com/cameronbowe/VouchleyAPI/wiki/Installation) wiki.
