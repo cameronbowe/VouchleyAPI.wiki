@@ -121,6 +121,16 @@ final String platform = review.getPlatform(); //Allows you to retrieve the revie
 
 ## Exceptions
 
-If an error is encountered, a `VouchleyException` will be utilized and thrown.
+A `VouchleyException` will be utilized and thrown if an error is encountered.
 
-There's nothing particularly special about the exception, it just serves as an effective way to distinguish our exceptions.
+There's nothing extraordinary about the exception, it just serves as an effective way to distinguish our exceptions.
+
+## Javadocs
+
+You can access the Javadocs for Vouchley on my software repository.
+
+Replace **version** with your desired version in [releases](https://github.com/cameronbowe/VouchleyAPI/releases).
+
+```
+https://software.cameronbowe.net/javadoc/public/net/cameronbowe/VouchleyAPI/<version>
+```
