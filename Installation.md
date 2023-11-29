@@ -1,8 +1,6 @@
 # Installation
 Let's get Vouchley's API installed within your project.
 
-**PLEASE WAIT UNTIL THIS IS UPLOADED TO THE MAVEN CENTRAL TO IMPLEMENT INTO YOUR PROJECTS, A TICKET IS CURRENTLY OPEN AND IT WILL BE ADDED SOON!**
-
 <details>
 <summary>Gradle (Groovy)</summary>
 
@@ -10,7 +8,7 @@ Let's get Vouchley's API installed within your project.
 Add the following line to your repositories.
 
 ```gradle
-mavenCentral()
+maven { url 'https://software.cameronbowe.net/public' }
 ```
 
 Add the following line to your dependencies.
@@ -18,7 +16,7 @@ Add the following line to your dependencies.
 Replace **version** with your desired version in [releases](https://github.com/cameronbowe/VouchleyAPI/releases).
 
 ```gradle
-implementation 'com.github.cameronbowe:VouchleyAPI:version'
+implementation 'net.cameronbowe:VouchleyAPI:version'
 ```
 
 </details>
@@ -30,7 +28,7 @@ implementation 'com.github.cameronbowe:VouchleyAPI:version'
 Add the following line to your repositories.
 
 ```gradle.kts
-mavenCentral()
+maven("https://software.cameronbowe.net/public")
 ```
 
 Add the following line to your dependencies.
@@ -38,7 +36,7 @@ Add the following line to your dependencies.
 Replace **version** with your desired version in [releases](https://github.com/cameronbowe/VouchleyAPI/releases).
 
 ```gradle.kts
-implementation("com.github.cameronbowe", "VouchleyAPI", "version")
+implementation("net.cameronbowe", "VouchleyAPI", "version")
 ```
 
 </details>
@@ -47,23 +45,22 @@ implementation("com.github.cameronbowe", "VouchleyAPI", "version")
 <summary>Maven</summary>
 
 <br>
-Add the following line to your repositories.
+Add the following lines to your repositories.
 
 ```xml
 <repository>
-    <id>central</id>
-    <url>https://repo1.maven.org/maven2</url>
-    <name>Maven Central Repository</name>
+    <id>net.cameronbowe</id>
+    <url>https://software.cameronbowe.net/public</url>
 </repository>
 ```
 
-Add the following line to your dependencies.
+Add the following lines to your dependencies.
 
 Replace **version** with your desired version in [releases](https://github.com/cameronbowe/VouchleyAPI/releases).
 
 ```xml
 <dependency>
-    <groupId>com.github.cameronbowe</groupId>
+    <groupId>net.cameronbowe</groupId>
     <artifactId>VouchleyAPI</artifactId>
     <version>version</version>
 </dependency>
