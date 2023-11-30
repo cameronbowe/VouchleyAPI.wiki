@@ -7,6 +7,8 @@ Let's get Vouchley's API installed within your project.
 <br>
 Add the following line to your repositories.
 
+Make sure to add this **above** your Maven Central repository as it will attempt to use the broken version on there.
+
 ```gradle
 maven { url 'https://software.cameronbowe.net/public' }
 ```
@@ -27,10 +29,13 @@ implementation 'net.cameronbowe:VouchleyAPI:version'
 <br>
 Add the following line to your repositories.
 
+Make sure to add this **above** your Maven Central repository as it will attempt to use the broken version on there.
+
 ```gradle.kts
 maven("https://software.cameronbowe.net/public")
 ```
 
+<br>
 Add the following line to your dependencies.
 
 Replace **version** with your desired version in [releases](https://github.com/cameronbowe/VouchleyAPI/releases).
@@ -47,6 +52,8 @@ implementation("net.cameronbowe", "VouchleyAPI", "version")
 <br>
 Add the following lines to your repositories.
 
+Make sure to add this **above** your Maven Central repository as it will attempt to use the broken version on there.
+
 ```xml
 <repository>
     <id>net.cameronbowe</id>
@@ -54,6 +61,7 @@ Add the following lines to your repositories.
 </repository>
 ```
 
+<br>
 Add the following lines to your dependencies.
 
 Replace **version** with your desired version in [releases](https://github.com/cameronbowe/VouchleyAPI/releases).
