@@ -3,12 +3,11 @@ Let's use Vouchley's API within your project.
 
 ## Setup
 
-<be>
-Before using any of the methods available in the API, you must set up your API key in `VouchleyAPI.class`.
-
+Before using any of the methods available in the API, you must set up your API key using the main utility class.
+<br>
 If you do not have an API key, you can request one from [Vouchley](https://www.vouchley.com/docs/api/getting-started).
 
-The method below will setup your API key across the project.
+The method below will set up your API key for the entire project.
 
 ```java
 VouchleyAPI.setAPIKey(uuid);
