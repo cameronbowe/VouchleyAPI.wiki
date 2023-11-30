@@ -1,6 +1,19 @@
 # Usage
 Let's use Vouchley's API within your project.
 
+## Setup
+
+<be>
+Before using any of the methods available in the API, you must set up your API key in `VouchleyAPI.class`.
+
+If you do not have an API key, you can request one from [Vouchley](https://www.vouchley.com/docs/api/getting-started).
+
+The method below will setup your API key across the project.
+
+```java
+VouchleyAPI.setAPIKey(uuid);
+```
+
 ## Users
 <details>
 <summary>How do I retrieve a user by their ID?</summary>
@@ -8,7 +21,7 @@ Let's use Vouchley's API within your project.
 <br>
 You can retrieve a user by their ID by using the following code.
 
-If this method fails, it will throw a `VouchleyException`to let you know.
+If this method fails, it will throw a `VouchleyException` to let you know.
 
 This uses an external API, therefore you should handle any necessary logic around this code to make this thread-safe.
 
