@@ -1,6 +1,8 @@
-# Installation ![](https://img.shields.io/github/v/tag/cameronbowe/VouchleyAPI?style=for-the-badge&logoColor=white&label=Latest%20Release&labelColor=rgb(81%2C%2081%2C%2081)&color=rgb(124%2C%20124%2C%20124))
+# Installation 
 
 Let's get Vouchley's API installed within your project.
+
+![](https://img.shields.io/github/v/tag/cameronbowe/VouchleyAPI?style=for-the-badge&logoColor=white&label=Latest%20Release&labelColor=rgb(81%2C%2081%2C%2081)&color=rgb(124%2C%20124%2C%20124))
 
 <details>
 <summary>Gradle (Groovy)</summary>
